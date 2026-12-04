@@ -34,8 +34,7 @@ Before reading the guides below, skim [Concepts](concepts.md) to make sure you'r
 
 [Guides](guides/index.md) are reference recipes for packaging specific kinds of software.
 
-!!! tip
-    If you only want to run a program from a Git checkout, you may not need to publish anything at all. See [Local feeds](local-feeds.md).
+If you only want to run a program from a Git checkout, see [Local feeds](local-feeds.md).
 
 !!! tip
     The `0install-feed` and `0install-publish` [agent skills](https://github.com/0install/agent-skills) can write the template, generate and test the feed, and set up publishing for you.
