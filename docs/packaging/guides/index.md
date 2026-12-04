@@ -31,6 +31,9 @@ Each guide is self-contained, so you can jump to the one that matches what you'r
 [Libraries](libraries.md)
 : Components meant to be consumed by other feeds rather than run directly.
 
+!!! tip
+    The `0install-feed` [agent skill](https://github.com/0install/agent-skills) contains matching recipes for .NET, Java, Python, native packages and libraries, so an AI coding agent can apply them for you.
+
 ## What every feed needs
 
 Regardless of platform, a publishable feed should set:

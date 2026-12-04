@@ -2,6 +2,9 @@
 
 This tutorial takes you from "I have a binary release" to "anyone in the world can run my app with `0install run https://example.com/myapp.xml`". We'll use [0template](../../tools/0template.md) to generate the feed, [0publish](../../tools/0publish.md) to sign it, and GitHub Pages to host the result.
 
+!!! tip
+    The `0install-feed` and `0install-publish` [agent skills](https://github.com/0install/agent-skills) can automate these steps for you. They leave key handling to you and ask before signing or pushing anything.
+
 By the end you will have:
 
 - A signed feed at `https://YOURNAME.github.io/myapp/myapp.xml`.

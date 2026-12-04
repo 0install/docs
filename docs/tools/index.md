@@ -31,6 +31,9 @@ This section contains various utility programs that make using Zero Install easi
 [pom2feed](https://github.com/0install/pom2feed)
 : The Zero Install Maven Integration connects the world of Zero Install with Apache Maven. With this project Zero Install gets access to the huge number of Java projects available at Maven Central. This is made possible by two components: the pom2feed-service and the pom2feed-maven-plugin.
 
+!!! tip
+    0template, 0publish and 0bootstrap can also be driven by AI coding agents using the `0install-feed` and `0install-publish` [agent skills](https://github.com/0install/agent-skills).
+
 ## Compiling
 
 [0compile](0compile/index.md)

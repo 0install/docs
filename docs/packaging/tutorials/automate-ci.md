@@ -4,6 +4,9 @@ The [previous tutorial](publish-app.md) had you running `0template` and `0publis
 
 This tutorial moves the work to GitHub Actions. When you push a tag, CI builds the archives, generates the per-version feed, merges it into the master feed on GitHub Pages, and signs the result with a key stored as a repository secret. You keep using [0template](../../tools/0template.md) and [0publish](../../tools/0publish.md).
 
+!!! tip
+    The `0install-publish` [agent skill](https://github.com/0install/agent-skills) can generate this workflow for you.
+
 This tutorial assumes you've worked through [Publishing your own app](publish-app.md): you have a `myapp.xml.template`, a feed URL, and a GPG key.
 
 By the end you will have:

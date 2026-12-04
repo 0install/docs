@@ -17,3 +17,6 @@ To get a 0install application:
     ```
 
     Or create a [menu entry](menu.md) or [command-line alias](alias.md) to launch it later.
+
+!!! tip
+    AI coding agents can use 0install too. The `0install` [agent skill](https://github.com/0install/agent-skills) lets an agent run tools with `0install run`, without installing anything or touching your `PATH`, automatically bootstrapping 0install itself if needed.
