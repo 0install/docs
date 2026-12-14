@@ -1770,7 +1770,7 @@ Removes an implementation from the cache.
 
 Makes sure an implementation has not been damaged (i.e. if manifest digest has not changed).
 
-**Usage:** `0install store verify [DIRECTORY] DIGEST`
+**Usage:** `0install store verify (DIRECTORY DIGEST | DIGEST+)`
 
 <table>
 <tr>
