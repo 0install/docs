@@ -57,7 +57,7 @@ Zero Install lets your users install programs in a way that's as secure as insta
 : You can add launchers to `$PATH` using `0install add`, and you can add menu entries using `0desktop`. Put the scripts or .desktop files in a common directory, just as with any other program. You should set up sharing before doing this, or every user will have to download a separate copy of the program.
 
 ... limit which programs can be installed?
-: This is not yet supported. Talk to us!
+: On Windows, you can use [kiosk mode](../details/kiosk-mode.md) to restrict users to the programs listed in a [catalog](../specifications/catalog.md) you choose. This is not yet supported on Linux and macOS.
 
 ## Software developer
 
