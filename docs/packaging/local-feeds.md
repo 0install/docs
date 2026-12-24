@@ -8,13 +8,13 @@ Normally, 0install downloads a feed from the web, selects a version, downloads t
 
 ## A simple example
 
-Let's say you have a simple Python 2 program, `hello.py`:
+Let's say you have a simple Python 3 program, `hello.py`:
 
 ```python
-print "Hello World!"
+print("Hello World!")
 ```
 
-You could make this runnable by specifying a [shebang line](https://en.wikipedia.org/wiki/Shebang_%28Unix%29). But that wouldn't work on Windows (which doesn't support them). Also, different versions of Linux need different lines (e.g. `#!/usr/bin/python` on Debian, but `#!/usr/bin/python2` on Arch).
+You could make this runnable by specifying a [shebang line](https://en.wikipedia.org/wiki/Shebang_%28Unix%29) such as `#!/usr/bin/env python3`. But that wouldn't work on Windows (which doesn't support them). It also only works if a suitable version of Python is already installed.
 
 Instead, we can create a _local feed_ to say how to run it. Create `hello.xml` in the same directory:
 
@@ -27,7 +27,7 @@ Instead, we can create a _local feed_ to say how to run it. Create `hello.xml` i
   <implementation id="." version="0.1-pre">
     <command name='run' path='hello.py'>
       <runner interface='https://apps.0install.net/python/python.xml'>
-        <version before='3'/>
+        <version not-before='3'/>
       </runner>
     </command>
   </implementation>
@@ -49,12 +49,13 @@ $ hello-dev
 Hello World!
 
 $ 0install select hello.xml
-\- URI: /home/bob/hello/hello.xml
+- URI: /home/bob/hello/hello.xml
   Version: 0.1-pre
   Path: /home/bob/hello
-  \- URI: https://apps.0install.net/python/python.xml
-    Version: 2.7.3
-    Path: (package:deb:python2.7:2.7.3:x86_64)
+  
+  - URI: https://apps.0install.net/python/python.xml
+    Version: 3.12.3-0-2.1
+    Path: (package:deb:python3:3.12.3-0-2.1:x86_64)
 ```
 
 This will work on Linux, macOS, Windows, etc.
