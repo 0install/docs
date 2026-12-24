@@ -13,7 +13,7 @@ It is the easiest way to package closed-source Windows apps that ship as `.exe` 
 To setup 0capture on your system you can run:
 
 ```
-0install add 0capture https://github.com/0install/0capture
+0install add 0capture https://apps.0install.net/0install/0capture.xml
 ```
 
 If you prefer a GUI, you can use the "New Feed Wizard" in the Windows version of [0publish-gui](0publish-gui.md), which provides similar functionality.
