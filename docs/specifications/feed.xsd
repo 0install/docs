@@ -673,6 +673,13 @@
             </xs:documentation>
           </xs:annotation>
         </xs:attribute>
+        <xs:attribute name="source" type="xs:boolean" default="false">
+          <xs:annotation>
+            <xs:documentation>
+              Indicates that a source implementation is needed rather than a binary.
+            </xs:documentation>
+          </xs:annotation>
+        </xs:attribute>
         <xs:attribute name="use" type="xs:string">
           <xs:annotation>
             <xs:documentation>
@@ -719,6 +726,13 @@
           <xs:annotation>
             <xs:documentation>
               The name of the command in the interface to use.
+            </xs:documentation>
+          </xs:annotation>
+        </xs:attribute>
+        <xs:attribute name="source" type="xs:boolean" default="false">
+          <xs:annotation>
+            <xs:documentation>
+              Indicates that a source implementation is needed rather than a binary.
             </xs:documentation>
           </xs:annotation>
         </xs:attribute>
