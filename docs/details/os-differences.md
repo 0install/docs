@@ -52,8 +52,8 @@ The Linux and Windows versions mostly use the same formats for configuration fil
 `~/.config/0install.net/injector/interfaces` on Linux contains file names with colons in them. In the Windows counterpart `%appdata%\0install.net\injector\interfaces` these are encoded as `%3a`.
 
 When extracting implementations Zero Install preserves executable-bits and symlinks and considers them when calculating [manifest digests](../specifications/manifest.md).  
-Windows does not have a concept of executable bits. Instead, Zero Install for Windows stores this information in a file called `.xbit` in the top-level directory of each implementation.  
-On Windows Administrator privileges are required to create symlinks. Therefore Zero Install creates [Cygwin-style symlinks](https://cygwin.com/cygwin-ug-net/using.html#pathnames-symlinks) instead of "real" NTFS symlinks.
+Windows does not have a concept of executable bits. Instead, Zero Install for Windows marks each executable file with an [NTFS alternate data stream](https://learn.microsoft.com/en-us/windows/win32/fileio/file-streams) called `xbit`.  
+On Windows creating symlinks requires Administrator privileges or [Developer Mode](https://learn.microsoft.com/en-us/windows/advanced-settings/developer-mode). If neither is available or if a symlink points outside of the implementation, Zero Install creates a [Cygwin-style symlink](https://cygwin.com/cygwin-ug-net/using.html#pathnames-symlinks) instead of a "real" NTFS symlink.
 
 See also: [File locations](file-locations.md)
 
